@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> 
+        <%= title %>
+    </title>
+</head>
+<body>
+    <h1><%= title %></h1>
+    <p style="color: red;"> <%= error %>  </p>
+    <form action="/user/register" method="post" id="form">
+            Username: <input type="text" name="username">
+            Email: <input type="email" name="email">
+            Password: <input type="password" name="password">
+            <button type="submit">Register</button>
+    </form>
+
+    <script src="/javascript/script.js"></script>
+</body>
+</html>
